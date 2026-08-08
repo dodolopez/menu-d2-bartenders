@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu de Drinks - D2 Bartenders</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@3.7.3/dist/full.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        terracotta: '#E2725B',
+                        darkbg: '#121212',
+                        cardbg: '#1E1E1E'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #121212; color: #E5E5E5; padding-bottom: 2rem; }
+        .text-terracotta { color: #E2725B; }
+        .bg-terracotta { background-color: #E2725B; color: #fff; }
+        .collapse-title { font-weight: 600; font-size: 1.125rem; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="navbar bg-darkbg border-b border-gray-800 sticky top-0 z-50 shadow-md">
+        <div class="flex-1">
+            <a class="btn btn-ghost normal-case text-xl text-terracotta tracking-widest uppercase font-bold">D2 Bartenders</a>
+        </div>
+    </div>
+
+    <!-- Container Principal -->
+    <div class="p-4 max-w-md mx-auto space-y-6">
+        
+        <div class="text-center mb-6">
+            <h1 class="text-2xl font-bold mb-1">Guia de Preparo</h1>
+            <p class="text-sm text-gray-400">Toque no drink para expandir a receita e o método.</p>
+        </div>
+
+        <!-- Caipirinhas -->
+        <div class="collapse collapse-arrow bg-cardbg shadow-lg border border-gray-800">
+            <input type="radio" name="my-accordion-2" checked="checked" /> 
+            <div class="collapse-title flex items-center gap-4">
+                <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=150&q=80" alt="Caipirinha" class="w-12 h-12 object-cover rounded-full border border-gray-700">
+                <span>Caipirinhas (O Clássico)</span>
+            </div>
+            <div class="collapse-content text-sm text-gray-300">
+                <p class="text-terracotta mb-2 font-semibold">Vodka, Saquê ou Cachaça</p>
+                <ul class="list-disc list-inside mb-3 space-y-1">
+                    <li>50 ml da bebida base</li>
+                    <li>1 Limão Tahiti inteiro</li>
+                    <li>2 a 3 colheres bailarina de açúcar (ou 20ml xarope)</li>
+                    <li>Gelo até o topo</li>
+                </ul>
+                <div class="bg-black/30 p-3 rounded-lg">
+                    <p class="font-bold mb-1">Preparo (Batido):</p>
+                    <p>1. Corte o limão e retire o <span class="text-terracotta">miolo branco</span> (isso evita que amargue o drink).</p>
+                    <p>2. No copo, macere o limão junto com o açúcar.</p>
+                    <p>3. Adicione gelo até a borda e a dose da bebida escolhida.</p>
+                    <p>4. Passe para a coqueteleira e bata vigorosamente.</p>
+                    <p>5. Sirva no copo baixo On the rocks usando o mesmo gelo.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sex on the Beach -->
+        <div class="collapse collapse-arrow bg-cardbg shadow-lg border border-gray-800">
+            <input type="radio" name="my-accordion-2" /> 
+            <div class="collapse-title flex items-center gap-4">
+                <img src="https://images.unsplash.com/photo-1595981267035-7b04d84b5f48?auto=format&fit=crop&w=150&q=80" alt="Sex on the Beach" class="w-12 h-12 object-cover rounded-full border border-gray-700">
+                <span>Sex on the Beach</span>
+            </div>
+            <div class="collapse-content text-sm text-gray-300">
+                <ul class="list-disc list-inside mb-3 space-y-1">
+                    <li>40 ml de Vodka</li>
+                    <li>20 ml de Licor de Pêssego</li>
+                    <li>Suco de Laranja</li>
+                    <li>Xarope de Morango</li>
+                </ul>
+                <div class="bg-black/30 p-3 rounded-lg">
+                    <p class="font-bold mb-1">Preparo (Montado):</p>
+                    <p>1. Encha um copo Long Drink de gelo.</p>
+                    <p>2. Adicione a vodka e o licor de pêssego.</p>
+                    <p>3. Complete com suco de laranja até faltar 1 dedo para a borda.</p>
+                    <p>4. Despeje delicadamente o xarope de morango para afundar e dar o efeito visual.</p>
+                    <p>5. Decore com uma fatia de laranja.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lagoa Azul -->
+        <div class="collapse collapse-arrow bg-cardbg shadow-lg border border-gray-800">
+            <input type="radio" name="my-accordion-2" /> 
+            <div class="collapse-title flex items-center gap-4">
+                <img src="https://images.unsplash.com/photo-1601614457788-2cb20790757a?auto=format&fit=crop&w=150&q=80" alt="Lagoa Azul" class="w-12 h-12 object-cover rounded-full border border-gray-700">
+                <span>Lagoa Azul</span>
+            </div>
+            <div class="collapse-content text-sm text-gray-300">
+                <ul class="list-disc list-inside mb-3 space-y-1">
+                    <li>50 ml de Vodka</li>
+                    <li>45 ml de Xarope de Casca de Laranja</li>
+                    <li>Água com gás</li>
+                    <li>3 Fatias de limão</li>
+                </ul>
+                <div class="bg-black/30 p-3 rounded-lg">
+                    <p class="font-bold mb-1">Preparo (Montado):</p>
+                    <p>1. Distribua as 3 fatias de limão pelas paredes internas de uma Taça Gorda.</p>
+                    <p>2. Encha de gelo.</p>
+                    <p>3. Adicione a vodka e o xarope de laranja.</p>
+                    <p>4. Complete com água com gás e puxe levemente com a colher do fundo para misturar.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Limoneto -->
+        <div class="collapse collapse-arrow bg-cardbg shadow-lg border border-gray-800">
+            <input type="radio" name="my-accordion-2" /> 
+            <div class="collapse-title flex items-center gap-4">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=150&q=80" alt="Limoneto" class="w-12 h-12 object-cover rounded-full border border-gray-700">
+                <span>Limoneto</span>
+            </div>
+            <div class="collapse-content text-sm text-gray-300">
+                <ul class="list-disc list-inside mb-3 space-y-1">
+                    <li>50 ml de Vodka</li>
+                    <li>1/2 Limão Tahiti em gomos</li>
+                    <li>6 a 8 folhas de Hortelã</li>
+                    <li>15 a 20 ml de Xarope Simples</li>
+                    <li>Água com gás</li>
+                </ul>
+                <div class="bg-black/30 p-3 rounded-lg">
+                    <p class="font-bold mb-1">Preparo (Macerado e Montado):</p>
+                    <p>1. Macere os gomos de limão levemente com o xarope no fundo do copo Long Drink.</p>
+                    <p>2. Dê um tapa na hortelã e jogue no copo.</p>
+                    <p>3. Encha de gelo, adicione a vodka e puxe com a colher bailarina.</p>
+                    <p>4. Complete com água com gás.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seduction -->
+        <div class="collapse collapse-arrow bg-cardbg shadow-lg border border-gray-800">
+            <input type="radio" name="my-accordion-2" /> 
+            <div class="collapse-title flex items-center gap-4">
+                <img src="https://images.unsplash.com/photo-1587223075055-82e9a937ddff?auto=format&fit=crop&w=150&q=80" alt="Seduction" class="w-12 h-12 object-cover rounded-full border border-gray-700">
+                <span>Seduction</span>
+            </div>
+            <div class="collapse-content text-sm text-gray-300">
+                <ul class="list-disc list-inside mb-3 space-y-1">
+                    <li>50 ml de Cachaça</li>
+                    <li>4 a 5 cubos de Melancia</li>
+                    <li>15 ml de Suco de Limão</li>
+                    <li>10 ml de Xarope Simples (Opcional)</li>
+                    <li>Grãos de Pimenta Rosa</li>
+                </ul>
+                <div class="bg-black/30 p-3 rounded-lg">
+                    <p class="font-bold mb-1">Preparo (Batido):</p>
+                    <p>1. Na coqueteleira, macere bem a melancia.</p>
+                    <p>2. Adicione a cachaça, o suco de limão, o xarope e muito gelo. Bata bem.</p>
+                    <p>3. Faça uma coagem dupla (coador de bar + peneira fina) para um Copo Baixo com gelo fresco.</p>
+                    <p>4. Coloque de 4 a 6 grãos de pimenta rosa flutuando por cima do gelo.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Brasil Tropical -->
+        <div class="collapse collapse-arrow bg-cardbg shadow-lg border border-gray-800">
+            <input type="radio" name="my-accordion-2" /> 
+            <div class="collapse-title flex items-center gap-4">
+                <img src="https://images.unsplash.com/photo-1536935338773-84642228f95a?auto=format&fit=crop&w=150&q=80" alt="Brasil Tropical" class="w-12 h-12 object-cover rounded-full border border-gray-700">
+                <span>Brasil Tropical</span>
+            </div>
+            <div class="collapse-content text-sm text-gray-300">
+                <ul class="list-disc list-inside mb-3 space-y-1">
+                    <li>50 ml de Vodka</li>
+                    <li>3 a 4 Uvas</li>
+                    <li>3 pedaços de Abacaxi</li>
+                    <li>20 ml de Xarope de Pêssego</li>
+                    <li>40 ml de Suco de Laranja</li>
+                    <li>Folhas de Hortelã</li>
+                </ul>
+                <div class="bg-black/30 p-3 rounded-lg">
+                    <p class="font-bold mb-1">Preparo (Batido):</p>
+                    <p>1. Macere muito bem as uvas e o abacaxi na coqueteleira.</p>
+                    <p>2. Dê um tapa na hortelã e coloque junto, assim como os outros ingredientes líquidos e o gelo.</p>
+                    <p>3. Bata com bastante vigor.</p>
+                    <p>4. Coe (usando o coador de bar) para um Long Drink ou Taça cheio de gelo.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
